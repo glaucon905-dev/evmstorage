@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evmstorage"
+version = "0.1.0"
+description = "EVM storage slot calculator for smart contract auditing"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "glaucon905-dev"}
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+keywords = ["ethereum", "evm", "solidity", "storage", "smart-contracts", "auditing"]
+dependencies = [
+    "click>=8.0",
+    "web3>=6.0",
+]
+
+[project.scripts]
+evmstorage = "evmstorage.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/glaucon905-dev/evmstorage"
+Repository = "https://github.com/glaucon905-dev/evmstorage"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["evmstorage*"]
